@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-17T17:54:49.486Z",
+  "updated": "2026-12-17T22:02:12.879Z",
   "site": {
     "title": "PortWatch VI",
     "heroImage": "assets/img/hero.jpg",
@@ -386,7 +386,7 @@
         "drycheetah84/TomBox"
       ],
       "stats": {
-        "stars": 1811,
+        "stars": 1810,
         "forks": 116,
         "openIssues": 54,
         "createdAt": "2026-11-21T08:08:39Z",
@@ -1036,7 +1036,7 @@
         "forks": 3,
         "openIssues": 1,
         "createdAt": "2026-11-20T22:59:15Z",
-        "pushedAt": "2026-12-17T10:29:07Z",
+        "pushedAt": "2026-12-17T18:01:58Z",
         "commits7d": 11,
         "archived": false,
         "missing": false,
@@ -1386,7 +1386,7 @@
         "openIssues": 1,
         "createdAt": "2026-11-22T14:40:55Z",
         "pushedAt": "2026-12-10T18:25:18Z",
-        "commits7d": 3,
+        "commits7d": 0,
         "archived": false,
         "missing": false
       },
@@ -1730,7 +1730,7 @@
       "kind": "Asset extractor",
       "desc": "CLI and desktop app: models to glTF, textures and map data from your own install.",
       "stats": {
-        "stars": 201,
+        "stars": 203,
         "pushedAt": "2026-12-17T02:52:00Z"
       }
     },
@@ -1802,8 +1802,8 @@
       "kind": "Curated list",
       "desc": "Running list of open-source GTA VI reverse-engineering tools and layers.",
       "stats": {
-        "stars": 1241,
-        "pushedAt": "2026-12-16T12:51:13Z"
+        "stars": 1245,
+        "pushedAt": "2026-12-17T21:36:10Z"
       }
     },
     {
@@ -2035,7 +2035,7 @@
       "language": "Rust",
       "stars": 36,
       "createdAt": "2026-11-24T21:56:08Z",
-      "pushedAt": "2026-12-15T23:33:07Z",
+      "pushedAt": "2026-12-17T22:04:48Z",
       "defaultBranch": "main",
       "sources": [
         "GitHub search"
@@ -9267,13 +9267,6 @@
       "pushedAt": "2026-12-17T15:04:05Z"
     },
     {
-      "repo": "DinosaurPlanetRecomp/dino-recomp",
-      "reason": "off-topic (not about GTA VI or Xbox Series)",
-      "auto": true,
-      "seenAt": "2026-12-17",
-      "pushedAt": "2026-12-06T23:10:27Z"
-    },
-    {
       "repo": "SplitScreen-Me/splitscreenme-nucleus",
       "reason": "off-topic (not about GTA VI or Xbox Series)",
       "auto": true,
@@ -9293,6 +9286,34 @@
       "auto": true,
       "seenAt": "2026-12-17",
       "pushedAt": "2026-12-17T11:34:06.066Z"
+    },
+    {
+      "repo": "skitzellez/PS1-GameVault",
+      "reason": "thin (substance 9)",
+      "auto": true,
+      "seenAt": "2026-12-17",
+      "pushedAt": "2026-12-17T21:52:14Z"
+    },
+    {
+      "repo": "Baishantao/DmC-H120",
+      "reason": "off-topic (not about GTA VI or Xbox Series)",
+      "auto": true,
+      "seenAt": "2026-12-17",
+      "pushedAt": "2026-12-17T17:08:39Z"
+    },
+    {
+      "repo": "master4824/gta4-reversed",
+      "reason": "off-topic (not about GTA VI or Xbox Series)",
+      "auto": true,
+      "seenAt": "2026-12-17",
+      "pushedAt": "2026-12-17T18:11:48Z"
+    },
+    {
+      "repo": "DinosaurPlanetRecomp/dino-recomp",
+      "reason": "off-topic (not about GTA VI or Xbox Series)",
+      "auto": true,
+      "seenAt": "2026-12-17",
+      "pushedAt": "2026-12-06T23:10:27Z"
     }
   ],
   "changes": [
@@ -9304,7 +9325,7 @@
     {
       "date": "2026-12-17",
       "kind": "new",
-      "text": "Scout spotted ReZOnGithub/VIctory-lap (possible effort, substance 76)."
+      "text": "Scout spotted ReZOnGithub/VIctory-lap (possible effort, substance 75)."
     },
     {
       "date": "2026-12-17",
@@ -9479,17 +9500,17 @@
     {
       "date": "2026-12-17",
       "kind": "new",
-      "text": "Scout spotted Clascheurduturfu/xodus-windows-import (possible effort, substance 54)."
-    },
-    {
-      "date": "2026-12-17",
-      "kind": "new",
-      "text": "Scout spotted spacexjr/Netherite (possible effort, substance 80)."
+      "text": "Scout spotted spacexjr/Netherite (possible effort, substance 83)."
     },
     {
       "date": "2026-12-17",
       "kind": "new",
       "text": "Scout spotted x6j1ZiqfbxA3u12HVk/Project-Americas (possible effort, substance 75)."
+    },
+    {
+      "date": "2026-12-17",
+      "kind": "new",
+      "text": "Scout spotted Clascheurduturfu/xodus-windows-import (possible effort, substance 54)."
     },
     {
       "date": "2026-12-17",
@@ -9529,7 +9550,7 @@
     {
       "date": "2026-12-17",
       "kind": "new",
-      "text": "Scout spotted Doll-Eye/forza-motorsport-mac (possible effort, substance 37)."
+      "text": "Scout spotted Doll-Eye/forza-motorsport-mac (possible effort, substance 36)."
     },
     {
       "date": "2026-12-17",
@@ -9954,9 +9975,9 @@
       "xbox series emulator"
     ],
     "x": "(\"gta 6\" OR \"gta vi\" OR gta6) (recomp OR emulator OR \"pc port\" OR scarlett) github.com -is:retweet",
-    "lastRun": "2026-12-17T17:54:49.486Z",
-    "lastSummary": "14 refreshed, 0 READMEs changed, 205 new candidates, 0 flagged.",
-    "lastDmcaCheck": "2026-12-17T17:54:49.486Z",
+    "lastRun": "2026-12-17T22:02:12.879Z",
+    "lastSummary": "14 refreshed, 0 READMEs changed, 205 new candidates, 0 flagged, 5 errors.",
+    "lastDmcaCheck": "2026-12-17T22:02:12.879Z",
     "lastEditorRun": "2026-11-23T13:48:48.000Z"
   },
   "headlines": [
